@@ -52,6 +52,10 @@ const items = byYearDesc(media, (m) => m.year);
   .media-card__kind { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; }
   .media-card__kind--press { background: var(--blue-soft); color: var(--blue); }
   .media-card__kind--speaking { background: var(--accent-soft); color: var(--accent); }
+  /* Четвёртый тип: контурная плашка вместо ещё одной заливки — цвета бренда уже разобраны
+     press/speaking, а вводить новый оттенок ради одной метки избыточно.
+     padding на 1px меньше, чтобы рамка не увеличила плашку относительно соседних. */
+  .media-card__kind--interview { background: transparent; border: 1px solid var(--border-strong); color: var(--text); padding: 3px 9px; }
   .media-card__kind--profile { background: var(--surface-2); color: var(--text-muted); }
   .media-card__arrow { color: var(--text-muted); transition: color 0.2s ease, transform 0.2s ease; }
   .media-card:hover .media-card__arrow { color: var(--accent); transform: translate(2px, -2px); }

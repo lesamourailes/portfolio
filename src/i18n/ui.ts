@@ -54,6 +54,7 @@ export const ui = {
   media_kind: {
     press: { ru: 'Публикация', en: 'Press' },
     speaking: { ru: 'Выступление', en: 'Speaking' },
+    interview: { ru: 'Интервью', en: 'Interview' },
     profile: { ru: 'Профиль', en: 'Profile' },
   },
   contact: {

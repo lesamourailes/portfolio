@@ -283,9 +283,17 @@ export const education = [
   },
 ];
 
-export type MediaItem = { title: L; source: string; year: string; url: string; kind: 'press' | 'speaking' | 'profile' };
+export type MediaItem = { title: L; source: string; year: string; url: string; kind: 'press' | 'speaking' | 'interview' | 'profile' };
 
 export const media: MediaItem[] = [
+  {
+    title: {
+      ru: 'От продавца-консультанта до Head of Product',
+      en: 'From sales consultant to Head of Product',
+    },
+    source: 'vc.ru', year: '2026', kind: 'interview',
+    url: 'https://vc.ru/ai/3040982-kak-vyrasti-v-produktovogo-lidera',
+  },
   {
     title: {
       ru: 'Как создавать продукты, востребованные на зарубежных рынках',
