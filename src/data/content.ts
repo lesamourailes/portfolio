@@ -473,8 +473,8 @@ export const portfolio: { web: PortfolioItem[]; mobile: PortfolioItem[] } = {
       ],
     },
     {
-      src: '/portfolio/my-shifts.jpg',
-      preview: '/portfolio/my-shifts-preview.jpg',
+      src: '/portfolio/hh.jpg',
+      preview: '/portfolio/hh-preview.jpg',
       title: { ru: 'Интеграция с hh.ru', en: 'hh.ru integration' },
       description: { ru: 'WebView в разделе «Подработка»', en: 'WebView in the “Gig work” section' },
       bullets: [
