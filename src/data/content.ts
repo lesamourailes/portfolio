@@ -98,7 +98,7 @@ export const services: Service[] = [
       { ru: 'MVP и go-to-market', en: 'MVP and go-to-market' },
       { ru: 'Первые продажи и структура команды', en: 'First sales and team structure' },
     ],
-    anchor: { ru: 'За 3 месяца запустил совместный продукт с hh.ru', en: 'Launched a joint product with hh.ru in 3 months' },
+    anchor: { ru: 'За 3 месяца запустил совместный продукт с hh.ru', en: 'Launched a joint product with HH in 3 months' },
   },
 ];
 
@@ -458,7 +458,7 @@ export const portfolio: { web: PortfolioItem[]; mobile: PortfolioItem[] } = {
       bullets: [
         { ru: 'Чек-ин по GPS, анкетирование', en: 'GPS check-in, surveys' },
         { ru: 'Авто-расчёт выполнения KPI (SoS, планограмма…)', en: 'Automatic KPI calculation (SoS, planogram…)' },
-        { ru: 'Исправление ситуации во время визита, не постфактум', en: 'Fixing issues during the visit, not after the fact' },
+        { ru: 'Исправление ситуации во время визита', en: 'Fixing issues during the visit' },
       ],
     },
     {
@@ -469,17 +469,17 @@ export const portfolio: { web: PortfolioItem[]; mobile: PortfolioItem[] } = {
       bullets: [
         { ru: 'Склейка и проверка на охват категории', en: 'Stitching and category-coverage check' },
         { ru: 'Офлайн режим в случае отсутствия интернета', en: 'Offline mode when there is no internet' },
-        { ru: 'Точность 98+%', en: '98+% accuracy' },
+        { ru: 'Точность 98+%, отслеживание фрода', en: '98+% accuracy, fraud detection' },
       ],
     },
     {
       src: '/portfolio/hh.jpg',
       preview: '/portfolio/hh-preview.jpg',
-      title: { ru: 'Интеграция с hh.ru', en: 'hh.ru integration' },
-      description: { ru: 'Новый раздел «Подработка»', en: 'New “Gig work” section' },
+      title: { ru: 'Интеграция с hh.ru', en: 'HH integration' },
+      description: { ru: 'Новое направление и раздел «Подработка»', en: 'New business line and “Gig work” section' },
       bullets: [
         { ru: 'Симбиоз двух лидеров рынка HR Tech', en: 'A symbiosis of two HR-tech market leaders' },
-        { ru: 'Бронирование смен пользователями hh.ru', en: 'Shift booking by hh.ru users' },
+        { ru: 'Бронирование смен пользователями hh.ru', en: 'Shift booking by HH users' },
         { ru: 'Все чувствительные флоу в «Моей смене» (legal)', en: 'All sensitive flows handled in My Shift (legal)' },
       ],
     },
@@ -489,7 +489,7 @@ export const portfolio: { web: PortfolioItem[]; mobile: PortfolioItem[] } = {
       preview: '/portfolio/pulse-ru-preview.png',
       previewEn: '/portfolio/pulse-en-preview.png',
       title: { ru: 'Pulse', en: 'Pulse' },
-      description: { ru: 'AI-ассистент любого сотрудника компании', en: 'AI assistant for any company employee' },
+      description: { ru: 'Личный AI-ассистент сотрудника', en: 'An employee’s personal AI assistant' },
       bullets: [
         { ru: 'Распознавание запроса в любой форме', en: 'Understands a request in any form' },
         { ru: 'Конвертация в SQL и выборка данных из базы', en: 'Converts to SQL and queries the database' },
