@@ -476,11 +476,11 @@ export const portfolio: { web: PortfolioItem[]; mobile: PortfolioItem[] } = {
       src: '/portfolio/hh.jpg',
       preview: '/portfolio/hh-preview.jpg',
       title: { ru: 'Интеграция с hh.ru', en: 'hh.ru integration' },
-      description: { ru: 'WebView в разделе «Подработка»', en: 'WebView in the “Gig work” section' },
+      description: { ru: 'Новый раздел «Подработка»', en: 'New “Gig work” section' },
       bullets: [
+        { ru: 'Симбиоз двух лидеров рынка HR Tech', en: 'A symbiosis of two HR-tech market leaders' },
         { ru: 'Бронирование смен пользователями hh.ru', en: 'Shift booking by hh.ru users' },
         { ru: 'Все чувствительные флоу в «Моей смене» (legal)', en: 'All sensitive flows handled in My Shift (legal)' },
-        { ru: 'Лидер рынка HR tech', en: 'HR-tech market leader' },
       ],
     },
     {
