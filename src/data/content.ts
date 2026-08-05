@@ -118,8 +118,8 @@ export const testimonials: Testimonial[] = [
   },
   {
     quote: {
-      ru: 'С первого месяца — чёткое продуктовое видение. Фундамент его проектов оказался настолько прочным, что мы развивали их и после его ухода. Его AI-прогнозирование трейд-маркетинга Accenture превратила в собственный продукт, а распознавание полки он довёл до 93% и масштабировал на всю страну.',
-      en: 'From his very first month, a clear product vision. The foundation he built was so solid that we kept developing his projects after he left. Accenture turned his AI trade-marketing forecasting into its own product, and he brought shelf recognition to 93% accuracy and scaled it nationwide.',
+      ru: 'Чёткое продуктовое видение с первого месяца. Фундамент, который он выстроил, оказался настолько прочным, что реализованные им решения приносят пользу бизнесу даже спустя 6 лет после его ухода, а AI-прогнозирование промо Accenture даже превратила в часть своего продуктового портфеля.',
+      en: 'A clear product vision from his very first month. The foundation he built proved so solid that the solutions he delivered still benefit the business even 6 years after he left — and Accenture even turned his AI promo forecasting into part of its own product portfolio.',
     },
     name: 'Никита Буртный',
     role: { ru: 'Директор по ИТ', en: 'CIO' },
