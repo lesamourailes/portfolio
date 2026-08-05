@@ -173,7 +173,7 @@ export const experience: Experience[] = [
     highlights: [
       { ru: 'Посчитал unit-экономику, согласовал общие цели, продуктовую стратегию и RoadMap с C-level обеих сторон.', en: 'Calculated unit economics; aligned shared goals, product strategy and roadmap with C-level on both sides.' },
       { ru: 'Ускорил воронку на 21% и увеличил конверсию в верхней части воронки на 15%.', en: 'Sped up the funnel by 21% and raised top-of-funnel conversion by 15%.' },
-      { ru: 'За 3 месяца запустил новое продуктовое направление, привлёк 3 платящих клиентов и передал в коммерцию.', en: 'Launched a new product line in 3 months, closed 3 paying customers and handed it over to the commercial team.' },
+      { ru: 'За 3 месяца запустил новое продуктовое направление, привлёк 3 платящих клиентов', en: 'Launched a new product line in 3 months and closed 3 paying customers' },
       { ru: 'Координировал подготовку команды и участвовал в финальной стадии инвестиционной сделки.', en: 'Coordinated the team’s preparation and took part in the final stage of the investment deal.' },
     ],
     tags: ['Product strategy', 'Unit-economics', 'Marketplace', 'C-level alignment'],
