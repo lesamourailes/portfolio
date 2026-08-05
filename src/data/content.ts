@@ -102,36 +102,49 @@ export const services: Service[] = [
   },
 ];
 
-export type Testimonial = { quote: L; name: string; role: L; company: string };
+export type Testimonial = { quote: L; name: string; role: L; company: string; photo?: string };
 
-// ПРИМЕРЫ-ЗАГЛУШКИ. Заменить на реальные отзывы (с настоящими именами/компаниями) перед публикацией.
+// Реальные отзывы, собраны из рекомендательных писем (Desktop/«Фото и рекомендательные»).
 export const testimonials: Testimonial[] = [
   {
     quote: {
-      ru: 'Продукт стагнировал больше года. Артур за квартал пересобрал стратегию и воронку — ключевая метрика выросла на 15%. Мыслит как владелец бизнеса, а не исполнитель.',
-      en: 'The product had stalled for over a year. In a quarter Artur rebuilt the strategy and funnel — the key metric grew 15%. He thinks like a business owner, not a contractor.',
+      ru: 'Образец hands-on продакт-лидера: сам летал на производство, писал ТЗ и настраивал интеграции — и всегда держал фокус на бизнес-результате. Расширил линейку с 1 до 6 продуктов, поднял MAU на 60% и NPS с 30 до 50, вывел решения на 20+ рынков.',
+      en: 'A model hands-on product leader: he flew to the plant himself, wrote the specs and set up integrations — always keeping the focus on business results. He grew the lineup from 1 to 6 products, lifted MAU by 60% and NPS from 30 to 50, and took the solutions to 20+ markets.',
     },
-    name: 'Имя Фамилия',
-    role: { ru: 'CEO', en: 'CEO' },
-    company: 'Компания',
+    name: 'Максим Архипенков',
+    role: { ru: 'Генеральный директор', en: 'CEO' },
+    company: 'SmartMerch',
+    photo: '/testimonials/maxim.jpg',
   },
   {
     quote: {
-      ru: 'Собрал продукт с нуля и довёл до первых платящих клиентов за 3 месяца. Редкое сочетание продуктовой стратегии и умения доводить до результата.',
-      en: 'Built a product from scratch and got it to first paying customers in 3 months. A rare mix of product strategy and execution.',
+      ru: 'С первого месяца — чёткое продуктовое видение. Фундамент его проектов оказался настолько прочным, что мы развивали их и после его ухода. Его AI-прогнозирование трейд-маркетинга Accenture превратила в собственный продукт, а распознавание полки он довёл до 93% и масштабировал на всю страну.',
+      en: 'From his very first month, a clear product vision. The foundation he built was so solid that we kept developing his projects after he left. Accenture turned his AI trade-marketing forecasting into its own product, and he brought shelf recognition to 93% accuracy and scaled it nationwide.',
     },
-    name: 'Имя Фамилия',
-    role: { ru: 'Основатель', en: 'Founder' },
-    company: 'Компания',
+    name: 'Никита Буртный',
+    role: { ru: 'Директор по ИТ (2018–2021)', en: 'CIO (2018–2021)' },
+    company: 'IDS Borjomi Russia',
+    photo: '/testimonials/nikita.jpg',
   },
   {
     quote: {
-      ru: 'Настроил продуктовые процессы и метрики в команде, где их не было. Через полгода команда работает автономно и опирается на данные.',
-      en: 'Set up product processes and metrics in a team that had none. Six months on, the team runs autonomously and data-driven.',
+      ru: 'Продуктовое мышление, выходящее за рамки заказчика: ему важен измеримый результат, а не просто внедрённый софт. Чётко ставит задачи, находит компромиссы и доводит проект до полного масштабирования. Отмечаю ориентацию на результат и исключительную порядочность.',
+      en: 'Product thinking that goes well beyond a client’s role: he cares about a measurable result, not just installed software. He frames tasks clearly, finds compromises and drives a project to full rollout. I’d single out his focus on results and exceptional integrity.',
     },
-    name: 'Имя Фамилия',
-    role: { ru: 'CTO', en: 'CTO' },
-    company: 'Компания',
+    name: 'Александр Швыдченко',
+    role: { ru: 'Генеральный директор', en: 'CEO' },
+    company: 'iSellMore',
+    photo: '/testimonials/alexander.jpg',
+  },
+  {
+    quote: {
+      ru: 'Пример зрелого продуктового лидерства за рамками «просто работы». Как C-level безвозмездно приезжает на кэмпы, помог трудоустроить более 10 человек, проводит тестовые собеседования и делится опытом. Легко переключается со стратегии на прикладные задачи.',
+      en: 'An example of mature product leadership beyond “just a job”. As a C-level member he joins our camps pro bono, helped place 10+ people, runs mock interviews and shares his experience. He switches easily between strategy and hands-on tasks.',
+    },
+    name: 'Антон Шипунов',
+    role: { ru: 'Основатель Карьерного трека', en: 'Founder of the Career Track' },
+    company: 'ProductCamp',
+    photo: '/testimonials/anton.jpg',
   },
 ];
 

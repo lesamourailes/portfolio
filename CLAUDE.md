@@ -36,16 +36,22 @@ public/                    # portrait.jpg, og.png, favicon.svg, robots.txt,
                            # certificates/, gallery/, portfolio/, logos/
 ```
 
-**Порядок секций:** Hero → Companies (плашка логотипов) → About → *Services* → Experience → *Testimonials* → Skills → Portfolio → Communities («Ассоциации») → Media → Certificates → Gallery → Contact.
+**Порядок секций:** Hero → Companies (плашка логотипов) → About → *Services* → Experience → Testimonials («Что говорят коллеги») → Skills → Portfolio → Communities («Ассоциации») → Media → Certificates → Gallery → Contact.
 
-## ⚠️ Секции только для dev (не должны попасть в прод)
+## ⚠️ Секция только для dev (не должна попасть в прод)
 
-**Services** («Как я могу помочь?») и **Testimonials** («Отзывы») закрыты флагом `import.meta.env.DEV`:
-- в `Home.astro`: `{import.meta.env.DEV && <Services ... />}` и то же для `<Testimonials />`;
+**Services** («Как я могу помочь?») закрыта флагом `import.meta.env.DEV`:
+- в `Home.astro`: `{import.meta.env.DEV && <Services ... />}`;
 - в `Header.astro` — ссылка «Услуги» в навигации тоже под флагом.
 
-Итог: в `npm run dev` видны, в прод-сборке отсутствуют. Пользователь попросил это явно.
-**Отзывы содержат ЗАГЛУШКИ** («Имя Фамилия, CEO, Компания») — заменить на реальные перед снятием флага.
+Итог: в `npm run dev` видна, в прод-сборке отсутствует. Пользователь попросил это явно.
+
+**Testimonials («Что говорят коллеги») — уже В ПРОДЕ** (флаг снят 5 авг 2026, когда появились реальные
+отзывы). 4 карточки собраны из рекомендательных писем (`Desktop/Фото и рекомендательные`): Максим
+Архипенков (SmartMerch), Никита Буртный (IDS Borjomi), Александр Швыдченко (iSellMore), Антон Шипунов
+(ProductCamp). Фото — квадратные аватары `public/testimonials/*.jpg` (обработаны `sharp`, 320×320, автофокус
+на лице). Тип `Testimonial` получил поле `photo?`; в `Testimonials.astro` фолбэк на инициалы, если фото нет.
+Сетка 2×2. Тексты сжаты вручную из писем (≤5 строк), двуязычные.
 
 ## Правила работы (согласованы с пользователем)
 

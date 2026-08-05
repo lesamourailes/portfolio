@@ -19,7 +19,9 @@ const initials = (name: string) => name.split(' ').map((w) => w[0]).join('').sli
           <span class="tcard__mark" aria-hidden="true">“</span>
           <blockquote class="tcard__quote">{t(tst.quote, locale)}</blockquote>
           <figcaption class="tcard__author">
-            <span class="tcard__avatar" aria-hidden="true">{initials(tst.name)}</span>
+            {tst.photo
+              ? <img class="tcard__avatar tcard__avatar--photo" src={tst.photo} alt={tst.name} loading="lazy" width="44" height="44" />
+              : <span class="tcard__avatar" aria-hidden="true">{initials(tst.name)}</span>}
             <span class="tcard__meta">
               <span class="tcard__name">{tst.name}</span>
               <span class="tcard__role">{t(tst.role, locale)} · {tst.company}</span>
@@ -32,7 +34,7 @@ const initials = (name: string) => name.split(' ').map((w) => w[0]).join('').sli
 </section>
 
 <style>
-  .testimonials { margin-top: 44px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .testimonials { margin-top: 44px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
   .tcard {
     position: relative; margin: 0; display: flex; flex-direction: column;
     background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
@@ -46,6 +48,7 @@ const initials = (name: string) => name.split(' ').map((w) => w[0]).join('').sli
     display: flex; align-items: center; justify-content: center;
     background: var(--accent-soft); color: var(--accent); font-weight: 600; font-size: 14px;
   }
+  .tcard__avatar--photo { object-fit: cover; background: var(--surface-2); }
   .tcard__meta { display: flex; flex-direction: column; }
   .tcard__name { font-weight: 600; }
   .tcard__role { font-size: 13px; color: var(--text-muted); }
