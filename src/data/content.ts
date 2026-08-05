@@ -102,7 +102,7 @@ export const services: Service[] = [
   },
 ];
 
-export type Testimonial = { quote: L; name: string; role: L; company: string; photo?: string };
+export type Testimonial = { quote: L; name: L; role: L; company: string; photo?: string };
 
 // Реальные отзывы, собраны из рекомендательных писем (Desktop/«Фото и рекомендательные»).
 export const testimonials: Testimonial[] = [
@@ -111,7 +111,7 @@ export const testimonials: Testimonial[] = [
       ru: 'Образец hands-on продакт-лидера: лично присутствовал на производстве, составлял ТЗ и погружался в детали разработки. Всегда держит фокус на бизнес-результате. Для меня главный из них — успешное масштабирование нашего продуктового портфеля на 4 клиентов в 20 странах мира.',
       en: 'A model hands-on product leader: he was on the factory floor in person, wrote the specs and dug into the development details. He always keeps the focus on business results. For me, the main one is the successful scaling of our product portfolio to 4 clients across 20 countries.',
     },
-    name: 'Максим Архипенков',
+    name: { ru: 'Максим Архипенков', en: 'Maxim Arkhipenkov' },
     role: { ru: 'Генеральный директор', en: 'CEO' },
     company: 'SmartMerch',
     photo: '/testimonials/maxim.jpg',
@@ -121,7 +121,7 @@ export const testimonials: Testimonial[] = [
       ru: 'Чёткое продуктовое видение с первого месяца. Фундамент, который он выстроил, оказался настолько прочным, что реализованные им решения приносят пользу бизнесу даже спустя 6 лет после его ухода, а NRM (AI-прогнозирование промо-кампаний) Accenture даже превратила в часть своего продуктового портфеля.',
       en: 'A clear product vision from his very first month. The foundation he built proved so solid that the solutions he delivered still benefit the business even 6 years after he left — and Accenture even turned NRM (AI forecasting of promo campaigns) into part of its own product portfolio.',
     },
-    name: 'Никита Буртный',
+    name: { ru: 'Никита Буртный', en: 'Nikita Burtnyi' },
     role: { ru: 'Директор по ИТ', en: 'CIO' },
     company: 'Mixit',
     photo: '/testimonials/nikita.jpg',
@@ -131,7 +131,7 @@ export const testimonials: Testimonial[] = [
       ru: 'Продуктовое мышление, выходящее за рамки базовых сценариев: ему важен измеримый эффект, а не просто успешное внедрение софта. Чётко ставит задачи, находит компромиссы и доводит проект от идеи до кратного масштабирования. Отмечу ориентацию на результат и исключительную порядочность.',
       en: 'Product thinking that goes beyond the basic scenarios: he cares about a measurable impact, not just a successful software rollout. He frames tasks clearly, finds compromises and drives a project from idea to manifold scale. I’d single out his focus on results and exceptional integrity.',
     },
-    name: 'Александр Швыдченко',
+    name: { ru: 'Александр Швыдченко', en: 'Aleksandr Shvydchenko' },
     role: { ru: 'Генеральный директор', en: 'CEO' },
     company: 'iSellMore',
     photo: '/testimonials/alexander.jpg',
@@ -141,7 +141,7 @@ export const testimonials: Testimonial[] = [
       ru: 'Пример зрелого продуктового лидерства. Как руководитель уровня C-level безвозмездно приезжает на кэмпы, помог трудоустроить более 10 человек, проводит тестовые собеседования, делится опытом и выступает в роли ментора для начинающих специалистов. Легко переключается со стратегии на прикладные задачи.',
       en: 'An example of mature product leadership. As a C-level leader he joins our camps pro bono, helped place 10+ people, runs mock interviews, shares his experience and mentors junior specialists. He switches easily between strategy and hands-on tasks.',
     },
-    name: 'Антон Шипунов',
+    name: { ru: 'Антон Шипунов', en: 'Anton Shipunov' },
     role: { ru: 'Основатель Карьерного трека', en: 'Founder of the Career Track' },
     company: 'ProductCamp',
     photo: '/testimonials/anton.jpg',

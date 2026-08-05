@@ -20,10 +20,10 @@ const initials = (name: string) => name.split(' ').map((w) => w[0]).join('').sli
           <blockquote class="tcard__quote">{t(tst.quote, locale)}</blockquote>
           <figcaption class="tcard__author">
             {tst.photo
-              ? <img class="tcard__avatar tcard__avatar--photo" src={tst.photo} alt={tst.name} loading="lazy" width="44" height="44" />
-              : <span class="tcard__avatar" aria-hidden="true">{initials(tst.name)}</span>}
+              ? <img class="tcard__avatar tcard__avatar--photo" src={tst.photo} alt={t(tst.name, locale)} loading="lazy" width="44" height="44" />
+              : <span class="tcard__avatar" aria-hidden="true">{initials(t(tst.name, locale))}</span>}
             <span class="tcard__meta">
-              <span class="tcard__name">{tst.name}</span>
+              <span class="tcard__name">{t(tst.name, locale)}</span>
               <span class="tcard__role">{t(tst.role, locale)} · {tst.company}</span>
             </span>
           </figcaption>
