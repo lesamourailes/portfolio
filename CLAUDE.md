@@ -80,6 +80,12 @@ git push origin main   # Vercel соберёт за ~1–2 мин
 - **Cookie-баннер** — внизу `Layout.astro`, согласие в `localStorage['cookie-consent']`.
 - **Verification-мета-теги** Google (`google-site-verification`) и Яндекс (`yandex-verification`) в `<head>` — **не удалять**, иначе слетит подтверждение в Search Console / Вебмастере.
 - sitemap (`@astrojs/sitemap` → `/sitemap-index.xml`), `robots.txt`, JSON-LD Person, hreflang (ru/en/x-default), OG/Twitter, canonical → `https://www.arturmarkarian.com`.
+- **OG-превью `public/og.png`** (1200×630, одно на обе локали) — слоган **впечатан в картинку**. Генерируется `node scripts/make-og.mjs` (SVG→sharp). При смене hero-слогана `tagline` в `content.ts` — обновить `TAGLINE` в скрипте и перегенерировать. ⚠️ Telegram/соцсети **кешируют** превью надолго; после деплоя обновлять руками (Telegram — прогнать ссылку через @WebpageBot).
+
+## Поведение шапки (Header.astro, `<script>`)
+
+- **Scrollspy:** активный раздел подсвечивается акцентом (`.nav a.is-active`, `.mobile-nav a.is-active` → `--accent`). Логика: последний `section[id]` из nav-якорей, чей `top ≤ 90px` (опорная линия под липкой шапкой). `updateSpy()` зовётся прямо в `onScroll` (без rAF — он замирает в фоновой вкладке).
+- **Сохранение позиции при смене языка:** тексты RU/EN разной длины, поэтому пиксели не годятся — сохраняем `{раздел, доля прокрутки в нём}` в `sessionStorage['langAnchor']` при клике по переключателю, восстанавливаем на целевой странице `scrollTo({behavior:'instant'})`. `history.scrollRestoration` временно `manual`, возвращается в `auto` на `load`. ⚠️ Тестировать только в ВИДИМОЙ вкладке: в скрытой панели превью rAF/плавный скролл заморожены — оба поведения там не воспроизводятся, хотя код рабочий.
 
 ## Контент — факты
 
