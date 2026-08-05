@@ -138,8 +138,8 @@ export const testimonials: Testimonial[] = [
   },
   {
     quote: {
-      ru: 'Пример зрелого продуктового лидерства за рамками «просто работы». Как C-level безвозмездно приезжает на кэмпы, помог трудоустроить более 10 человек, проводит тестовые собеседования и делится опытом. Легко переключается со стратегии на прикладные задачи.',
-      en: 'An example of mature product leadership beyond “just a job”. As a C-level member he joins our camps pro bono, helped place 10+ people, runs mock interviews and shares his experience. He switches easily between strategy and hands-on tasks.',
+      ru: 'Пример зрелого продуктового лидерства. Как руководитель уровня C-level безвозмездно приезжает на кэмпы, помог трудоустроить более 10 человек, проводит тестовые собеседования, делится опытом и выступает в роли ментора для начинающих специалистов. Легко переключается со стратегии на прикладные задачи.',
+      en: 'An example of mature product leadership. As a C-level leader he joins our camps pro bono, helped place 10+ people, runs mock interviews, shares his experience and mentors junior specialists. He switches easily between strategy and hands-on tasks.',
     },
     name: 'Антон Шипунов',
     role: { ru: 'Основатель Карьерного трека', en: 'Founder of the Career Track' },
