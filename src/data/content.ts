@@ -122,8 +122,8 @@ export const testimonials: Testimonial[] = [
       en: 'From his very first month, a clear product vision. The foundation he built was so solid that we kept developing his projects after he left. Accenture turned his AI trade-marketing forecasting into its own product, and he brought shelf recognition to 93% accuracy and scaled it nationwide.',
     },
     name: 'Никита Буртный',
-    role: { ru: 'Директор по ИТ (2018–2021)', en: 'CIO (2018–2021)' },
-    company: 'IDS Borjomi Russia',
+    role: { ru: 'Директор по ИТ', en: 'CIO' },
+    company: 'Mixit',
     photo: '/testimonials/nikita.jpg',
   },
   {
