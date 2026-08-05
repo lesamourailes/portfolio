@@ -108,8 +108,8 @@ export type Testimonial = { quote: L; name: string; role: L; company: string; ph
 export const testimonials: Testimonial[] = [
   {
     quote: {
-      ru: 'Образец hands-on продакт-лидера: лично присутствовал на производстве, составлял ТЗ и погружался в детали разработки. Всегда держит фокус на бизнес-результате. Для меня главный его результат — это успешное масштабирование нашего продуктового портфеля на 20 стран.',
-      en: 'A model hands-on product leader: he was on the factory floor in person, wrote the specs and dug into the development details. He always keeps the focus on business results. For me, his key achievement is the successful scaling of our product portfolio to 20 countries.',
+      ru: 'Образец hands-on продакт-лидера: лично присутствовал на производстве, составлял ТЗ и погружался в детали разработки. Всегда держит фокус на бизнес-результате. Для меня главный из них — успешное масштабирование нашего продуктового портфеля на 4 клиентов в 20 странах мира.',
+      en: 'A model hands-on product leader: he was on the factory floor in person, wrote the specs and dug into the development details. He always keeps the focus on business results. For me, the main one is the successful scaling of our product portfolio to 4 clients across 20 countries.',
     },
     name: 'Максим Архипенков',
     role: { ru: 'Генеральный директор', en: 'CEO' },
