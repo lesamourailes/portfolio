@@ -128,8 +128,8 @@ export const testimonials: Testimonial[] = [
   },
   {
     quote: {
-      ru: 'Продуктовое мышление, выходящее за рамки базовых сценариев: ему важен измеримый эффект, а не просто успешное внедрение софта. Чётко ставит задачи, находит компромиссы и доводит проект до полного масштабирования. Отмечаю ориентацию на результат и исключительную порядочность.',
-      en: 'Product thinking that goes beyond the basic scenarios: he cares about a measurable impact, not just a successful software rollout. He frames tasks clearly, finds compromises and drives a project to full scale. I’d single out his focus on results and exceptional integrity.',
+      ru: 'Продуктовое мышление, выходящее за рамки базовых сценариев: ему важен измеримый эффект, а не просто успешное внедрение софта. Чётко ставит задачи, находит компромиссы и доводит проект от идеи до кратного масштабирования. Отмечу ориентацию на результат и исключительную порядочность.',
+      en: 'Product thinking that goes beyond the basic scenarios: he cares about a measurable impact, not just a successful software rollout. He frames tasks clearly, finds compromises and drives a project from idea to manifold scale. I’d single out his focus on results and exceptional integrity.',
     },
     name: 'Александр Швыдченко',
     role: { ru: 'Генеральный директор', en: 'CEO' },
