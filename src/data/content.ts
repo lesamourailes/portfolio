@@ -118,8 +118,8 @@ export const testimonials: Testimonial[] = [
   },
   {
     quote: {
-      ru: 'Чёткое продуктовое видение с первого месяца. Фундамент, который он выстроил, оказался настолько прочным, что реализованные им решения приносят пользу бизнесу даже спустя 6 лет после его ухода, а AI-прогнозирование промо Accenture даже превратила в часть своего продуктового портфеля.',
-      en: 'A clear product vision from his very first month. The foundation he built proved so solid that the solutions he delivered still benefit the business even 6 years after he left — and Accenture even turned his AI promo forecasting into part of its own product portfolio.',
+      ru: 'Чёткое продуктовое видение с первого месяца. Фундамент, который он выстроил, оказался настолько прочным, что реализованные им решения приносят пользу бизнесу даже спустя 6 лет после его ухода, а NRM (AI-прогнозирование промо-кампаний) Accenture даже превратила в часть своего продуктового портфеля.',
+      en: 'A clear product vision from his very first month. The foundation he built proved so solid that the solutions he delivered still benefit the business even 6 years after he left — and Accenture even turned NRM (AI forecasting of promo campaigns) into part of its own product portfolio.',
     },
     name: 'Никита Буртный',
     role: { ru: 'Директор по ИТ', en: 'CIO' },
