@@ -533,6 +533,8 @@ export const certificates: Certificate[] = [
   { src: '/certificates/pm-skills-test-1.jpg', title: { ru: 'Certificate', en: 'Certificate' }, issuer: { ru: '', en: '' }, year: '2026' },
   { src: '/certificates/pm-skills-test-2.jpg', title: { ru: 'Certificate', en: 'Certificate' }, issuer: { ru: '', en: '' }, year: '2026' },
   { src: '/certificates/productcamp-2025.png', title: { ru: 'ProductCamp', en: 'ProductCamp' }, issuer: { ru: 'Благодарственное письмо', en: 'Letter of appreciation' }, year: '2025' },
+  { src: '/certificates/productcamp-membership-2025.jpg', title: { ru: 'ProductCamp', en: 'ProductCamp' }, issuer: { ru: 'Сертификат о членстве', en: 'Certificate of membership' }, year: '2025' },
+  { src: '/certificates/expinet-2025.jpg', title: { ru: 'Expinet', en: 'Expinet' }, issuer: { ru: 'Диплом эксперта', en: 'Expert diploma' }, year: '2025' },
   { src: '/certificates/pm-in-it.jpg', title: { ru: 'Project Management in IT', en: 'Project Management in IT' }, issuer: { ru: 'Binary District', en: 'Binary District' }, year: '2019' },
   { src: '/certificates/itil.png', title: { ru: 'Повышение квалификации', en: 'Professional development' }, issuer: { ru: 'ITIL Foundation', en: 'ITIL Foundation' }, year: '2018' },
 ];
