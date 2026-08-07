@@ -301,6 +301,14 @@ export type MediaItem = { title: L; source: string; year: string; url: string; k
 export const media: MediaItem[] = [
   {
     title: {
+      ru: 'Вайб-кодинг — от быстрого MVP до реальных ограничений',
+      en: 'Vibe coding — from a fast MVP to real-world limits',
+    },
+    source: 'IT-World', year: '2026', kind: 'press',
+    url: 'https://www.it-world.ru/cionews/7tphlvio5qscgww8kwcowkksg8scs0k.html',
+  },
+  {
+    title: {
       ru: 'От продавца-консультанта до Head of Product',
       en: 'From sales consultant to Head of Product',
     },
