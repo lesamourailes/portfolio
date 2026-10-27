@@ -118,8 +118,8 @@ export const testimonials: Testimonial[] = [
   },
   {
     quote: {
-      ru: 'Чёткое продуктовое видение с первого месяца. Фундамент, который он выстроил, оказался настолько прочным, что реализованные им решения приносят пользу бизнесу даже спустя 6 лет после его ухода, а NRM (AI-прогнозирование промо-кампаний) Accenture даже превратила в часть своего продуктового портфеля.',
-      en: 'A clear product vision from his very first month. The foundation he built proved so solid that the solutions he delivered still benefit the business even 6 years after he left — and Accenture even turned NRM (AI forecasting of promo campaigns) into part of its own product portfolio.',
+      ru: 'Чёткое продуктовое видение с первого месяца. Фундамент, который он выстроил, оказался настолько прочным, что реализованные им решения приносят пользу бизнесу даже спустя 6 лет после его ухода, а TPMS (AI-прогнозирование промо-кампаний) Accenture даже превратила в часть своего продуктового портфеля.',
+      en: 'A clear product vision from his very first month. The foundation he built proved so solid that the solutions he delivered still benefit the business even 6 years after he left — and Accenture even turned TPMS (AI forecasting of promo campaigns) into part of its own product portfolio.',
     },
     name: { ru: 'Никита Буртный', en: 'Nikita Burtnyi' },
     role: { ru: 'Директор по ИТ', en: 'CIO' },
@@ -392,6 +392,18 @@ export const portfolio: { web: PortfolioItem[]; mobile: PortfolioItem[] } = {
       result: { ru: '+1.5% в объёме выручки', en: '+1.5% in revenue' },
     },
     {
+      src: '/portfolio/nrm-ru.png',
+      srcEn: '/portfolio/nrm-en.jpg',
+      title: { ru: 'TPMS', en: 'TPMS' },
+      description: { ru: 'Прогнозирование эффективности промо', en: 'Promo effectiveness forecasting' },
+      bullets: [
+        { ru: 'Интеграция со всеми учётными системами компании', en: 'Integration with all company accounting systems' },
+        { ru: 'Календарь планируемых промо-активностей', en: 'Calendar of planned promo activities' },
+        { ru: 'Авто-отклонение / согласование при достижении порога ROI', en: 'Auto rejection / approval upon reaching the ROI threshold' },
+      ],
+      result: { ru: 'На 25% выше скорость принятия решений', en: '25% faster decision-making' },
+    },
+    {
       src: '/portfolio/sm-factory.png',
       title: { ru: 'Оценка качества готовой продукции', en: 'Finished-goods quality control' },
       description: { ru: 'Софт и модернизация производственной линии', en: 'Software and production-line modernization' },
@@ -456,18 +468,6 @@ export const portfolio: { web: PortfolioItem[]; mobile: PortfolioItem[] } = {
         { ru: 'Автоматическое создание и наполнение договоров', en: 'Automatic creation and population of contracts' },
       ],
       result: { ru: 'Оптимизация ФОТ на 8%', en: '8% payroll cost optimization' },
-    },
-    {
-      src: '/portfolio/nrm-ru.png',
-      srcEn: '/portfolio/nrm-en.jpg',
-      title: { ru: 'NRM', en: 'NRM' },
-      description: { ru: 'Прогнозирование эффективности промо', en: 'Promo effectiveness forecasting' },
-      bullets: [
-        { ru: 'Интеграция со всеми учётными системами компании', en: 'Integration with all company accounting systems' },
-        { ru: 'Календарь планируемых промо-активностей', en: 'Calendar of planned promo activities' },
-        { ru: 'Авто-отклонение / согласование при достижении порога ROI', en: 'Auto rejection / approval upon reaching the ROI threshold' },
-      ],
-      result: { ru: 'На 25% выше скорость принятия решений', en: '25% faster decision-making' },
     },
   ],
   mobile: [
