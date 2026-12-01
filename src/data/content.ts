@@ -546,6 +546,7 @@ export type Certificate = { src: string; title: L; issuer: L; year: string };
 
 export const certificates: Certificate[] = [
   { src: '/certificates/expinet-2025.jpg', title: { ru: 'Expinet', en: 'Expinet' }, issuer: { ru: 'Диплом эксперта', en: 'Expert diploma' }, year: '2026' },
+  { src: '/certificates/it-hr-awards-2026.jpg', title: { ru: 'IT HR Awards', en: 'IT HR Awards' }, issuer: { ru: 'Диплом члена жюри', en: 'Jury member diploma' }, year: '2026' },
   { src: '/certificates/productcamp-2026.jpg', title: { ru: 'ProductCamp', en: 'ProductCamp' }, issuer: { ru: 'Благодарственное письмо', en: 'Letter of appreciation' }, year: '2026' },
   { src: '/certificates/pm-skills-test-1.jpg', title: { ru: 'ProductDo', en: 'ProductDo' }, issuer: { ru: 'Skills test', en: 'Skills test' }, year: '2026' },
   { src: '/certificates/productcamp-2025.png', title: { ru: 'ProductCamp', en: 'ProductCamp' }, issuer: { ru: 'Благодарственное письмо', en: 'Letter of appreciation' }, year: '2025' },
