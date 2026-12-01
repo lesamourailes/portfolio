@@ -281,6 +281,14 @@ export const communities: Community[] = [
     group: 'jury',
     logoStyle: 'tile',
   },
+  {
+    title: { ru: 'IT HR Awards', en: 'IT HR Awards' },
+    detail: { ru: 'Член жюри премии', en: 'Jury member of the award' },
+    period: '2026',
+    logo: '/logos/it-hr-awards.png',
+    group: 'jury',
+    logoStyle: 'tile',
+  },
 ];
 
 export const education = [
