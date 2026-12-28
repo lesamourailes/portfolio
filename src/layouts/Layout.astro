@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import { russianEnabled } from '../i18n/ui';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { profile, contacts } from '../data/content';
@@ -43,14 +44,16 @@ const personLd = {
     <meta name="google-site-verification" content="17BjN4PRcs6zQqrXWM5mUQV33tS1bqnZda3JsxpTCOM" />
     <meta name="yandex-verification" content="524b31df8b7fba41" />
     <link rel="canonical" href={canonical} />
+    {russianEnabled && <>
     <link rel="alternate" hreflang="ru" href={ruHref} />
     <link rel="alternate" hreflang="en" href={enHref} />
     <link rel="alternate" hreflang="x-default" href={ruHref} />
+    </>}
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Artur Markarian" />
     <meta property="og:locale" content={ogLocale} />
-    <meta property="og:locale:alternate" content={ogLocaleAlt} />
+    {russianEnabled && <meta property="og:locale:alternate" content={ogLocaleAlt} />}
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
@@ -96,7 +99,7 @@ const personLd = {
       })();
     </script>
 
-    <script is:inline>
+    {russianEnabled && <script is:inline>
       (function () {
         if (location.pathname !== '/') return;
         var pref = null;
@@ -109,7 +112,7 @@ const personLd = {
           location.replace('/en' + location.search + location.hash);
         }
       })();
-    </script>
+    </script>}
   </head>
   <body>
     <Header locale={locale} path={path} />

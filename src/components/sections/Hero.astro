@@ -1,10 +1,10 @@
 ---
 import { profile, stats } from '../../data/content';
-import { ui, t } from '../../i18n/ui';
+import { ui, t, defaultLocale } from '../../i18n/ui';
 import type { Locale } from '../../data/content';
 interface Props { locale: Locale; }
 const { locale } = Astro.props;
-const base = locale === 'en' ? '/en' : '';
+const base = locale !== defaultLocale ? '/en' : '';
 ---
 <section class="hero">
   <div class="container hero__inner">

@@ -1,12 +1,8 @@
 ---
-import Layout from '../layouts/Layout.astro';
-import Home from '../components/Home.astro';
+import { russianEnabled } from '../i18n/ui';
+import EnglishPage from '../components/EnglishPage.astro';
+import RussianPage from '../components/RussianPage.astro';
+
+const Page = russianEnabled ? RussianPage : EnglishPage;
 ---
-<Layout
-  locale="ru"
-  path="/"
-  title="Артур Маркарян — Head of Product"
-  description="Портфолио Артура Маркаряна: 9+ лет в продуктовом менеджменте. Кейсы с измеримыми результатами, выступления, публикации и сертификаты."
->
-  <Home locale="ru" />
-</Layout>
+<Page />

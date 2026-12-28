@@ -1,7 +1,9 @@
 import type { Locale } from '../data/content';
 
-export const locales: Locale[] = ['ru', 'en'];
-export const defaultLocale: Locale = 'ru';
+import { russianEnabled } from './config.mjs';
+export { russianEnabled };
+export const locales: Locale[] = russianEnabled ? ['ru', 'en'] : ['en'];
+export const defaultLocale: Locale = russianEnabled ? 'ru' : 'en';
 
 export const ui = {
   nav: {
@@ -101,12 +103,12 @@ export function byYearDesc<T>(items: T[], getYear: (item: T) => string): T[] {
 
 export function localizedPath(path: string, locale: Locale): string {
   const clean = path.startsWith('/') ? path : `/${path}`;
-  if (locale === defaultLocale) return clean === '/' ? '/' : clean;
+  if (!russianEnabled || locale === defaultLocale) return clean === '/' ? '/' : clean;
   return `/en${clean === '/' ? '' : clean}`;
 }
 
 export function switchLocalePath(currentPath: string, target: Locale): string {
   let base = currentPath.replace(/^\/en(?=\/|$)/, '');
   if (base === '') base = '/';
-  return target === defaultLocale ? base : `/en${base === '/' ? '' : base}`;
+  return !russianEnabled || target === defaultLocale ? base : `/en${base === '/' ? '' : base}`;
 }

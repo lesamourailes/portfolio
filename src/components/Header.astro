@@ -1,12 +1,12 @@
 ---
 import Logo from './Logo.astro';
 import ThemeToggle from './ThemeToggle.astro';
-import { ui, t, switchLocalePath } from '../i18n/ui';
+import { ui, t, switchLocalePath, defaultLocale, russianEnabled } from '../i18n/ui';
 import type { Locale } from '../data/content';
 
 interface Props { locale: Locale; path: string; }
 const { locale, path } = Astro.props;
-const base = locale === 'en' ? '/en' : '';
+const base = locale !== defaultLocale ? '/en' : '';
 const other: Locale = locale === 'en' ? 'ru' : 'en';
 const otherPath = switchLocalePath(path, other);
 
@@ -30,11 +30,11 @@ const links = [
     </nav>
 
     <div class="header__actions">
-      <a class="lang" href={otherPath} hreflang={other} aria-label={other === 'en' ? 'Switch to English' : 'Переключить на русский'}>
+      {russianEnabled && <a class="lang" href={otherPath} hreflang={other} aria-label={other === 'en' ? 'Switch to English' : 'Переключить на русский'}>
         <span class={locale === 'ru' ? 'is-active' : ''}>RU</span>
         <span class="lang__sep">/</span>
         <span class={locale === 'en' ? 'is-active' : ''}>EN</span>
-      </a>
+      </a>}
       <ThemeToggle locale={locale} />
       <a class="btn btn--primary header__cta" href={`${base}/#contact`}>{t(ui.hero.cta_contact, locale)}</a>
       <button class="burger" type="button" aria-label="Menu" aria-expanded="false">
@@ -160,6 +160,7 @@ const links = [
   // Восстановление после перезагрузки на другом языке. Повторяем на window.load —
   // ленивые картинки выше могут сдвинуть вёрстку уже после DOMContentLoaded.
   (function restoreLangScroll() {
+    if (!langLink) return;
     let saved = null;
     try {
       const raw = sessionStorage.getItem('langAnchor');
