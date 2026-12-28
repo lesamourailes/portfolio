@@ -19,7 +19,7 @@ export const profile = {
 
 export const contacts = {
   email: 'artur.markaryan@yahoo.com',
-  telegram: { handle: '@amourailes', url: 'https://t.me/amourailes' },
+  telegram: { handle: '@arturmarkarian', url: 'https://t.me/arturmarkarian' },
   linkedin: 'https://www.linkedin.com/in/artur-markarian/',
   getmentor: 'https://getmentor.dev/mentor/artur-markarian-5874',
 };
